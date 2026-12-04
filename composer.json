@@ -1,6 +1,6 @@
 {
-    "name": "brookinsconsulting/bcsmoothgallery",
-    "description": "eZ Publish Legacy extension which provides a image gallery image slideshow. Great for smart developers!",
+    "name": "se7enxweb/bcsmoothgallery",
+    "description": "Adds an image gallery with a slideshow to Exponential sites.",
     "type": "exponential-extension",
     "keywords": [ "eZ Publish", "eZ Publish Legacy", "eZ Publish Platform", "image", "slideshow", "gallery", "extension", "datatype" ],
     "homepage": "https://github.com/brookinsconsulting/bcsmoothgallery",

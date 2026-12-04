@@ -13,7 +13,7 @@ class bcSmoothGalleryInfo
     public static function info()
     {
         return array( 'Name' => "<a href='https://github.com/brookinsconsulting/bcsmoothgallery'>eZ Smooth Gallery</a>",
-                      'Version' => "1.1.1",
+                      'Version' => "1.1.2",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) 1999 - 2024 <a href='http://brookinsconsulting.com' title='Brookins Consulting'>Brookins Consulting</a>, 2007 Alimi Nabil. All rights reserved.",
                       'License' => "GNU General Public License v2.0",
